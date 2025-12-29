@@ -1,0 +1,5 @@
+{
+  "name": "PolyArb 終端機",
+  "description": "專為 Polymarket 設計的高頻套利儀表板，可視化市場發現、訂單簿分析與執行邏輯。",
+  "requestFramePermissions": []
+}
